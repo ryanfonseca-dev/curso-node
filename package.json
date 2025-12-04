@@ -1,0 +1,35 @@
+{
+  "name": "cursonode",
+  "version": "1.0.0",
+  "description": "Repósitorio do curso de node JS",
+  "keywords": [
+    "nodejs",
+    "npm",
+    "express",
+    "fs",
+    "path",
+    "url",
+    "mongodb",
+    "udp",
+    "crypto"
+  ],
+  "homepage": "https://github.com/ryanfonseca-dev/curso-node#readme",
+  "bugs": {
+    "url": "https://github.com/ryanfonseca-dev/curso-node/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ryanfonseca-dev/curso-node.git"
+  },
+  "license": "MIT",
+  "author": "Ryan Fonseca",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}
